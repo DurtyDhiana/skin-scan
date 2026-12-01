@@ -1,4 +1,4 @@
-const API_URL = 'http://localhost:8000';
+const API_URL = 'https://skin-scan-6wdc.onrender.com';
 
 const fileInput = document.getElementById('fileInput');
 const scanBtn = document.getElementById('scanBtn');
